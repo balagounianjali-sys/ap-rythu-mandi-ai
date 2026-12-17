@@ -1,0 +1,22 @@
+const mandiData = [
+  { mandi: "Kurnool", mandiTe: "కర్నూలు", crop: "Onion", cropTe: "ఉల్లిపాయ", min: 1450, max: 2350, modal: 1980, trend: "+120" },
+  { mandi: "Adoni", mandiTe: "ఆదోని", crop: "Cotton", cropTe: "పత్తి", min: 6400, max: 7250, modal: 6950, trend: "+80" },
+  { mandi: "Nandyal", mandiTe: "నంద్యాల", crop: "Paddy", cropTe: "వరి", min: 2180, max: 2420, modal: 2310, trend: "+40" },
+  { mandi: "Yemmiganur", mandiTe: "ఎమ్మిగనూరు", crop: "Groundnut", cropTe: "వేరుశనగ", min: 5600, max: 6450, modal: 6100, trend: "-50" },
+  { mandi: "Guntur", mandiTe: "గుంటూరు", crop: "Red Chilli", cropTe: "ఎర్ర మిర్చి", min: 13500, max: 18200, modal: 16400, trend: "+350" },
+  { mandi: "Tenali", mandiTe: "తెనాలి", crop: "Turmeric", cropTe: "పసుపు", min: 11200, max: 13800, modal: 12600, trend: "+150" },
+  { mandi: "Vijayawada", mandiTe: "విజయవాడ", crop: "Paddy", cropTe: "వరి", min: 2200, max: 2480, modal: 2360, trend: "+60" },
+  { mandi: "Eluru", mandiTe: "ఏలూరు", crop: "Maize", cropTe: "మొక్కజొన్న", min: 2050, max: 2290, modal: 2190, trend: "+30" },
+  { mandi: "Rajahmundry", mandiTe: "రాజమండ్రి", crop: "Banana", cropTe: "అరటి", min: 1100, max: 1650, modal: 1400, trend: "+90" },
+  { mandi: "Kakinada", mandiTe: "కాకినాడ", crop: "Paddy", cropTe: "వరి", min: 2220, max: 2510, modal: 2390, trend: "+75" },
+  { mandi: "Visakhapatnam", mandiTe: "విశాఖపట్నం", crop: "Tomato", cropTe: "టమాటా", min: 1200, max: 1900, modal: 1600, trend: "-100" },
+  { mandi: "Vizianagaram", mandiTe: "విజయనగరం", crop: "Maize", cropTe: "మొక్కజొన్న", min: 2010, max: 2240, modal: 2140, trend: "+20" },
+  { mandi: "Srikakulam", mandiTe: "శ్రీకాకుళం", crop: "Cashew", cropTe: "జీడిపప్పు", min: 9800, max: 11500, modal: 10700, trend: "+200" },
+  { mandi: "Anantapur", mandiTe: "అనంతపురం", crop: "Groundnut", cropTe: "వేరుశనగ", min: 5800, max: 6700, modal: 6320, trend: "+140" },
+  { mandi: "Hindupur", mandiTe: "హిందూపురం", crop: "Tamarind", cropTe: "చింతపండు", min: 7500, max: 9800, modal: 8700, trend: "+110" },
+  { mandi: "Kadapa", mandiTe: "కడప", crop: "Turmeric", cropTe: "పసుపు", min: 11500, max: 14100, modal: 12950, trend: "+180" },
+  { mandi: "Proddatur", mandiTe: "ప్రొద్దుటూరు", crop: "Cotton", cropTe: "పత్తి", min: 6500, max: 7380, modal: 7080, trend: "+110" },
+  { mandi: "Tirupati", mandiTe: "తిరుపతి", crop: "Tomato", cropTe: "టమాటా", min: 1350, max: 2100, modal: 1780, trend: "+90" },
+  { mandi: "Nellore", mandiTe: "నెల్లూరు", crop: "Paddy", cropTe: "వరి", min: 2280, max: 2590, modal: 2450, trend: "+95" },
+  { mandi: "Ongole", mandiTe: "ఒంగోలు", crop: "Red Chilli", cropTe: "ఎర్ర మిర్చి", min: 13200, max: 17900, modal: 16100, trend: "+210" }
+];
